@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   // AVIF/WebP at high quality keeps photos HD while cutting bytes.
-  images: { formats: ["image/avif", "image/webp"], qualities: [75, 90], minimumCacheTTL: 2678400 },
+  images: { unoptimized: true, formats: ["image/avif", "image/webp"], qualities: [75, 90], minimumCacheTTL: 2678400 },
   compress: true,
   poweredByHeader: false,
   // Old and previously indexed URLs → final site structure (301).
