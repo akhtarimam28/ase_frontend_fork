@@ -1,5 +1,7 @@
 // Jharkhand districts and localities for the /location pages.
 
+import { ALL_LOCALITY_CONTENT } from "./locality-content";
+
 // `content` = real, locality-specific copy (landmarks, local projects, office). Only localities
 // with content are indexed and listed in the sitemap — template-only pages stay noindex to avoid
 // Google's doorway / scaled-content penalties.
@@ -87,6 +89,7 @@ const LOCALITY_CONTENT: Record<string, string[]> = {
     "Our head office is on Bargain Road (Road No. 3, Pragatisheel Nagar), so Bargain is the area we serve fastest — site surveys can often be scheduled the same day.",
     "Visit us to compare panels, inverters and lithium batteries before you decide, and get help with PM Surya Ghar subsidy and net-metering paperwork.",
   ],
+  ...ALL_LOCALITY_CONTENT,
 };
 
 export const DISTRICTS: District[] = ROWS.map(([slug, label, city, intro, industries, localities]) => {
